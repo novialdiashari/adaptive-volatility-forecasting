@@ -45,18 +45,6 @@ The notebook is organized into the following stages:
 13. Test conditional predictive ability and examine whether economic state variables explain adaptation gains.
 14. Export tables and figures, record run metadata, and package the results.
 
-## Repository contents
-
-```text
-.
-├── Adaptive_Volatility_Colab.ipynb   # Main end-to-end research notebook
-├── README.md                          # Project overview and run instructions
-└── results/                           # Generated when the notebook is executed
-    ├── figures/                       # Exported figures (PNG)
-    ├── tables/                        # Exported data and result tables (CSV)
-    └── run_metadata.json              # Execution environment and configuration
-```
-
 The notebook also creates `results_volatility_adaptive.zip` containing the generated results.
 
 ## Run the notebook
@@ -102,8 +90,7 @@ If you use this code in academic work, please cite the associated research manus
 
 ## Authors
 
-Aldi Ulfah and Novialdi Ashari  
-Universitas Sumatera Utara
+Sihaloho, Ulfah et al
 
 ## License
 
